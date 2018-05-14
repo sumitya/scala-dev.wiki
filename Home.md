@@ -7,5 +7,3 @@ It has folder wise topics with its small explanation and various program example
 Welcoming all to the scala-dev project.
 
 Thanks
-
-scala-dev community
